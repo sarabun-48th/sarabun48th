@@ -16,6 +16,7 @@ const read = (p) => fs.readFileSync(path.join(root, p), "utf8");
     ["public/48-events/og.png", "src/og-48-events.js"],
     ["public/ge-song-wish/og.png", "src/og-ge-song-wish.js"],
     ["public/jod-setlist/og.png", "src/og-jod-setlist.js"],
+    ["public/event-calendar/og.png", "src/og-event-calendar.js"],
   ];
   for (const [src, dest] of pairs) {
     const png = fs.readFileSync(path.join(root, src));
@@ -58,6 +59,10 @@ const modules = [
   ["public/jod-setlist/style.css", read("public/jod-setlist/style.css"), "text/plain"],
   ["public/jod-setlist/app.js", read("public/jod-setlist/app.js"), "text/plain"],
   ["public/jod-setlist/data.json", read("public/jod-setlist/data.json"), "text/plain"],
+  ["public/event-calendar/index.html", read("public/event-calendar/index.html"), "text/plain"],
+  ["public/event-calendar/style.css", read("public/event-calendar/style.css"), "text/plain"],
+  ["public/event-calendar/app.js", read("public/event-calendar/app.js"), "text/plain"],
+  ["public/event-calendar/data.json", read("public/event-calendar/data.json"), "text/plain"],
   ["src/og-landing.js", read("src/og-landing.js"), "application/javascript+module"],
   ["src/og-ge2026.js", read("src/og-ge2026.js"), "application/javascript+module"],
   ["src/og-ge6-results.js", read("src/og-ge6-results.js"), "application/javascript+module"],
@@ -66,6 +71,7 @@ const modules = [
   ["src/og-48-events.js", read("src/og-48-events.js"), "application/javascript+module"],
   ["src/og-ge-song-wish.js", read("src/og-ge-song-wish.js"), "application/javascript+module"],
   ["src/og-jod-setlist.js", read("src/og-jod-setlist.js"), "application/javascript+module"],
+  ["src/og-event-calendar.js", read("src/og-event-calendar.js"), "application/javascript+module"],
   ["src/brand.js", read("src/brand.js"), "application/javascript+module"],
 ];
 

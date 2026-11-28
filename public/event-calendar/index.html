@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สารบัญ48th · ปฏิทินงาน 48</title>
+  <meta name="description" content="สารบัญ48th ปฏิทินงาน BNK48 และ CGM48 เดือน พ.ย.–ธ.ค. 2026 ค้นหาและกรองได้ เพิ่มลงปฏิทินได้ ถอดจากตารางทางการ">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:title" content="สารบัญ48th · ปฏิทินงาน 48">
+  <meta property="og:description" content="ตารางงาน BNK48 และ CGM48 เดือน พ.ย.–ธ.ค. 2026 ค้นหา กรอง และเพิ่มลงปฏิทินได้">
+  <meta property="og:url" content="https://demo.sarabun48th.space/event-calendar/">
+  <meta property="og:image" content="https://demo.sarabun48th.space/event-calendar/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="สารบัญ48th · ปฏิทินงาน 48">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="สารบัญ48th · ปฏิทินงาน 48">
+  <meta name="twitter:description" content="ตารางงาน BNK48 และ CGM48 เดือน พ.ย.–ธ.ค. 2026 ค้นหา กรอง และเพิ่มลงปฏิทินได้">
+  <meta name="twitter:image" content="https://demo.sarabun48th.space/event-calendar/og.png">
+  <meta name="theme-color" content="#0c0a0b">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/webp" sizes="512x512" href="/icon-512.webp">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/event-calendar/style.css">
+</head>
+<body>
+  <header class="wrap top" id="top">
+    <a class="brand" href="/"><img class="logo" src="/logo.webp" width="32" height="32" alt="">sarabun<span>48th</span></a>
+    <nav>
+      <a href="/">หน้าแรก</a>
+      <a href="#browse">ปฏิทิน</a>
+      <a href="#stats">สถิติ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero cal-hero">
+      <p class="back"><a href="/">← กลับหน้าแรก</a></p>
+      <h1>ปฏิทินงาน 48</h1>
+      <p class="hero-date" id="hero-sub">BNK48 &amp; CGM48 Upcoming Event Schedule</p>
+      <p class="schedule-note" id="schedule-note" role="note"></p>
+    </section>
+
+    <section class="wrap" id="next" aria-label="งานถัดไป"></section>
+
+    <section class="wrap" id="browse">
+      <h2>ค้นหางาน <small>Calendar</small></h2>
+      <div class="toolbar">
+        <div class="toolbar-main">
+          <label class="sr-only" for="q">ค้นหาชื่องาน สมาชิก สถานที่ หรือจังหวัด</label>
+          <input id="q" type="search" placeholder="ค้นหางาน สมาชิก สถานที่ จังหวัด…" autocomplete="off">
+          <button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filters">ตัวกรอง</button>
+        </div>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="view-bar">
+        <div class="seg-view" role="tablist" aria-label="มุมมอง">
+          <button type="button" role="tab" id="tab-month" data-view="month">ปฏิทินเดือน</button>
+          <button type="button" role="tab" id="tab-list" data-view="list">รายการ</button>
+        </div>
+        <button type="button" class="btn ghost export" id="export-all">ดาวน์โหลด .ics ทั้งหมดที่กรอง</button>
+      </div>
+      <p class="hint count" id="count" aria-live="polite"></p>
+      <div id="view"></div>
+    </section>
+
+    <section class="wrap stats" id="stats">
+      <h2>สถิติ <small>Stats</small></h2>
+      <p class="hint" id="stats-hint"></p>
+      <div class="stat-cards" id="stat-cards"></div>
+      <h3 class="stat-sub">แยกตามประเภท</h3>
+      <ul class="type-bars" id="type-bars"></ul>
+    </section>
+
+    <section class="wrap notes" id="notes">
+      <h2>ที่มาและหมายเหตุ <small>Sources</small></h2>
+      <p class="source-note" id="schedule-note-2"></p>
+      <ul id="sources"></ul>
+      <p class="source-note" id="source-note"></p>
+      <ul id="footnotes" class="footnotes"></ul>
+    </section>
+    <p class="wrap to-top-wrap"><a class="to-top" href="#top">กลับขึ้นบน</a></p>
+  </main>
+
+  <footer class="wrap foot">
+    <div class="social" id="social"></div>
+    <p>ทำโดยแฟนคลับ เพื่อแฟนคลับ</p>
+    <p class="muted">© <span id="year"></span> sarabun48th</p>
+  </footer>
+  <!-- Cloudflare Web Analytics -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1652b090f2434ea888c572dae8dbba6f","version":"2024.11.0","send":{"to":"/cdn-cgi/rum"}}'></script>
+  <!-- End Cloudflare Web Analytics -->
+  <script type="module" src="/event-calendar/app.js"></script>
+</body>
+</html>

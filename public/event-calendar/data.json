@@ -1,0 +1,863 @@
+{
+  "meta": {
+    "titleTh": "ปฏิทินงาน 48",
+    "titleEn": "BNK48 & CGM48 Event Calendar",
+    "scheduleTitle": "BNK48 & CGM48 Upcoming Event Schedule — NOVEMBER - DECEMBER 2026",
+    "timezone": "Asia/Bangkok",
+    "scheduleNoteTh": "ตารางอาจเปลี่ยนแปลงได้ ยึดประกาศล่าสุดเป็นหลัก",
+    "sourceNote": "ตารางหลักมาจากภาพ Upcoming Event Schedule ที่ @bnk48official และ @cgm48official โพสต์เมื่อ 26 พ.ย. 2026 หน้านี้ถอดข้อความเองและไม่นำภาพมาแสดง ช่องที่อ่านไม่ชัดหรือขัดกับประกาศอื่นติดป้าย รอตรวจสอบ ข้อมูลจากแฟนคลับใช้ได้เมื่อระบุชื่อบัญชีและยังไม่ถือว่ายืนยัน",
+    "footnotes": [
+      "ถอดจากภาพตารางทางการครบทุกแถว บวกงาน MV Premiere วันที่ 5 ธ.ค. จากประกาศของ @cgm48official อีก 1 งาน (แถวในภาพ 12 แถว ส่วนจำนวนงานทั้งหมดดูที่แถบสถิติ ซึ่งนับจากไฟล์ข้อมูล)",
+      "ช่อง “[To be announced]” ในภาพ (รายชื่อสมาชิก Roadshow 12–13 และ 19–20 ธ.ค. และผู้ร่วมงานแฟนมีตวันเกิด 20 ธ.ค.) แสดงเป็น รอประกาศ",
+      "ตารางรวมไม่ระบุเวลาของแทบทุกงาน เวลาที่แสดงมาจากโพสต์ทางการเฉพาะงานเท่านั้น งานที่ไม่มีเวลาจะเพิ่มลงปฏิทินเป็นงานทั้งวัน",
+      "ประเภทงานและวง (BNK48 / CGM48 / ร่วม) ตั้งตามชื่องานและรายชื่อในภาพ ตารางไม่ได้ระบุประเภทไว้ School Tour เป็นประเภทของตัวเอง งาน Book Fansign จัดเป็น แฟนมีต ส่วน Detective Conan, Lanna Smile Station และ Santy Factory จัดเป็น อื่น ๆ ตัวกรองวง BNK48 และ CGM48 หมายถึงเฉพาะงานของวงนั้น งานที่จัดร่วมอยู่ใต้ BNK48 & CGM48",
+      "รายชื่อภาษาไทยของสมาชิกที่ใช้ค้นหาเป็นการสะกดแบบแฟนคลับ ไม่ได้มาจากทางการ และไม่แสดงบนหน้า",
+      "งานหลังเดือน ธ.ค. 2026 (เช่น CGM48 The Original Stage 1st Stage 29–31 ม.ค. 2027) ไม่อยู่ในภาพตารางนี้ จึงยังไม่ใส่ ดูได้ที่หน้า ตามงาน 48"
+    ]
+  },
+  "members": [
+    {
+      "id": "hoop",
+      "name": "Hoop",
+      "group": "BNK48",
+      "searchAliases": [
+        "ฮูป",
+        "ฮูพ"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "janry",
+      "name": "Janry",
+      "group": "BNK48",
+      "searchAliases": [
+        "แจนรี",
+        "แจนรี่"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "blythe",
+      "name": "Blythe",
+      "group": "BNK48",
+      "searchAliases": [
+        "ไบรท์",
+        "ไบร์ท",
+        "บลายธ์"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "grape",
+      "name": "Grape",
+      "group": "BNK48",
+      "searchAliases": [
+        "เกรป",
+        "เกรฟ"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "mail",
+      "name": "Mail",
+      "group": "BNK48",
+      "searchAliases": [
+        "เมล"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "mirin",
+      "name": "Mirin",
+      "group": "BNK48",
+      "searchAliases": [
+        "มิริน"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "khowjow",
+      "name": "Khowjow",
+      "group": "BNK48",
+      "searchAliases": [
+        "ข้าวโจ๊ก",
+        "เขาโจ๊ก"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "l",
+      "name": "L",
+      "group": "BNK48",
+      "searchAliases": [
+        "แอล"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "neen",
+      "name": "Neen",
+      "group": "BNK48",
+      "searchAliases": [
+        "นีน",
+        "นิ่น"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "arlee",
+      "name": "Arlee",
+      "group": "BNK48",
+      "searchAliases": [
+        "อาลี",
+        "อาร์ลี"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "emmy",
+      "name": "Emmy",
+      "group": "BNK48",
+      "searchAliases": [
+        "เอมมี่"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "luksorn",
+      "name": "Luksorn",
+      "group": "BNK48",
+      "searchAliases": [
+        "ลูกศร"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "patt",
+      "name": "Patt",
+      "group": "BNK48",
+      "searchAliases": [
+        "แพท"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "sindy",
+      "name": "Sindy",
+      "group": "BNK48",
+      "searchAliases": [
+        "ซินดี้"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "monet",
+      "name": "Monet",
+      "group": "BNK48",
+      "searchAliases": [
+        "โมเน่",
+        "โมเน่ต์"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "praew",
+      "name": "Praew",
+      "group": "BNK48",
+      "searchAliases": [
+        "แพรว"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "khaimook",
+      "name": "Khaimook",
+      "group": "BNK48",
+      "searchAliases": [
+        "ไข่มุก"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "group": "BNK48",
+      "searchAliases": [
+        "มิ้นท์",
+        "มินท์"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "wawa",
+      "name": "Wawa",
+      "group": "BNK48",
+      "searchAliases": [
+        "วาวา"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "yoghurt",
+      "name": "Yoghurt",
+      "group": "BNK48",
+      "searchAliases": [
+        "โยเกิร์ต"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "fame",
+      "name": "Fame",
+      "group": "BNK48",
+      "searchAliases": [
+        "เฟม"
+      ],
+      "searchAliasesOfficial": false
+    },
+    {
+      "id": "marine",
+      "name": "Marine",
+      "group": "BNK48",
+      "searchAliases": [
+        "มารีน"
+      ],
+      "searchAliasesOfficial": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-bnk-schedule",
+      "label": "ตาราง Upcoming Event Schedule พ.ย.–ธ.ค. 2026 (ภาพประกาศ) — @bnk48official 26 พ.ย. 2026 18:03 น.",
+      "handle": "bnk48official",
+      "kind": "official",
+      "url": "https://x.com/bnk48official/status/2125908386063741078",
+      "short": "ตารางรวม @bnk48official"
+    },
+    {
+      "id": "src-cgm-schedule",
+      "label": "ตารางเดียวกัน (สำเนา) — @cgm48official 26 พ.ย. 2026",
+      "handle": "cgm48official",
+      "kind": "official",
+      "url": "https://x.com/cgm48official/status/2125908466648936841",
+      "short": "ตารางรวม @cgm48official"
+    },
+    {
+      "id": "src-school-tour",
+      "label": "ประกาศ School Tour 27 พ.ย. 2026 (เวลา โรงเรียน รายชื่อ) — @bnk48official",
+      "handle": "bnk48official",
+      "kind": "official",
+      "url": "https://x.com/bnk48official/status/2125454432758562821",
+      "short": "ประกาศ School Tour"
+    },
+    {
+      "id": "src-bigc",
+      "label": "ประกาศ Roadshow บิ๊กซี ราชดำริ 28–29 พ.ย. 2026 (รายชื่อรายวัน และตารางเวลา) — @bnk48official",
+      "handle": "bnk48official",
+      "kind": "official",
+      "url": "https://x.com/bnk48official/status/2124018824270020619",
+      "short": "ประกาศ Roadshow บิ๊กซี ราชดำริ"
+    },
+    {
+      "id": "src-cgm-os-schedule",
+      "label": "ตาราง CGM48 Original Stage สถานีเชียงใหม่ (Lanna Smile Station, นิทรรศการ, แฟนไซน์) — @cgm48official 17 พ.ย. 2026",
+      "handle": "cgm48official",
+      "kind": "official",
+      "url": "https://x.com/cgm48official/status/2122570433685762102",
+      "short": "ตาราง CGM48 Original Stage"
+    },
+    {
+      "id": "src-cgm-mv",
+      "label": "Release Schedule 24 พ.ย.–5 ธ.ค. 2026 (มี MV Premiere 5 ธ.ค. ที่ Lanna Smile Station) — @cgm48official 23 พ.ย. 2026",
+      "handle": "cgm48official",
+      "kind": "official",
+      "url": "https://x.com/cgm48official/status/2124744761965990007",
+      "short": "Release Schedule ของทางการ"
+    },
+    {
+      "id": "src-cgm-os-merch",
+      "label": "สินค้าที่ระลึกและตู้ Photobooth ที่ Lanna Smile Station 5–6 ธ.ค. — @cgm48official",
+      "handle": "cgm48official",
+      "kind": "official",
+      "url": "https://x.com/cgm48official/status/2124029690377601467",
+      "short": "ประกาศสินค้าที่ระลึก"
+    },
+    {
+      "id": "src-cgm-os-visit",
+      "label": "Members Visit Round นิทรรศการ 7–11 ธ.ค. 2026 เวลา 10:00–20:00 น. ที่หอกลางเวียง — @cgm48official",
+      "handle": "cgm48official",
+      "kind": "official",
+      "url": "https://x.com/cgm48official/status/2123770839132672034",
+      "short": "ประกาศ Members Visit"
+    },
+    {
+      "id": "src-cgm-os-fansign",
+      "label": "Exhibition Book + Fansign Event 12–13 ธ.ค. 2026 ที่ Muan More Space — @cgm48official",
+      "handle": "cgm48official",
+      "kind": "official",
+      "url": "https://x.com/cgm48official/status/2123295206527447457",
+      "short": "ประกาศ Fansign"
+    },
+    {
+      "id": "src-fan-pawtel",
+      "label": "แฟนคลับ @Pawtel_Palm พิมพ์ซ้ำ “25-27 Dec BNK48 & CGM48 Santy Factory” (ตรงกับภาพทางการ ไม่ใช่โพสต์ทางการ)",
+      "handle": "Pawtel_Palm",
+      "kind": "fan",
+      "url": "https://x.com/Pawtel_Palm/status/2125911730291405097",
+      "short": "@Pawtel_Palm (แฟนคลับ)"
+    },
+    {
+      "id": "src-fan-valentine",
+      "label": "แฟนคลับ @valentinecgmfc สรุปตาราง 5–13 ธ.ค. ที่เชียงใหม่ (ระบุ 7 ธ.ค. นิทรรศการที่หอกลางเวียง — ยังไม่ใช่โพสต์ทางการ)",
+      "handle": "valentinecgmfc",
+      "kind": "fan",
+      "url": "https://x.com/valentinecgmfc/status/2125874861524566468",
+      "short": "@valentinecgmfc (แฟนคลับ)"
+    },
+    {
+      "id": "src-fan-monet",
+      "label": "แฟนคลับ @MonetBNK48FC ตารางงานเดือน พ.ย. ของ Monet (รอบ 29 พ.ย. เวลา 12:00–18:00 น. ตรงกับโพสต์ทางการ ไม่ใช่โพสต์ทางการ)",
+      "handle": "MonetBNK48FC",
+      "kind": "fan",
+      "url": "https://x.com/MonetBNK48FC/status/2125980507951480882",
+      "short": "@MonetBNK48FC (แฟนคลับ)"
+    }
+  ],
+  "events": [
+    {
+      "id": "school-tour-2026-11-27",
+      "nameTh": "School Tour อยากจะไปกับเธอ",
+      "name": "BNK48 & CGM48 Special Single “Kimi to Doko ka e Ikitai” School Tour",
+      "group": "both",
+      "type": "schooltour",
+      "start": "2026-11-27",
+      "end": "2026-11-27",
+      "startTime": "08:00",
+      "venue": "Sriayudhya School / Srinakharinwirot University Demonstration School Prasarnmit (Secondary Division)",
+      "venueTh": "โรงเรียนศรีอยุธยา ในพระอุปถัมภ์ฯ · โรงเรียนสาธิต มศว ประสานมิตร (ฝ่ายมัธยม)",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "stops": [
+        {
+          "time": "08:00",
+          "placeTh": "โรงเรียนศรีอยุธยา ในพระอุปถัมภ์ฯ",
+          "place": "Sriayudhya School",
+          "province": "Bangkok",
+          "provinceTh": "กรุงเทพฯ"
+        },
+        {
+          "time": "11:30",
+          "timeAlt": "12:00",
+          "timeUnconfirmed": true,
+          "placeTh": "โรงเรียนสาธิตมหาวิทยาลัยศรีนครินทรวิโรฒ ประสานมิตร (ฝ่ายมัธยม)",
+          "place": "Srinakharinwirot University Demonstration School Prasarnmit, Secondary Division",
+          "province": "Bangkok",
+          "provinceTh": "กรุงเทพฯ",
+          "timeBadge": "11:30 vs 12:00 น."
+        }
+      ],
+      "members": [
+        "blythe",
+        "grape",
+        "hoop",
+        "janry",
+        "mail",
+        "mirin"
+      ],
+      "membersNoteTh": "ภาพทางการไม่ได้แยกว่าใครไปโรงเรียนไหน",
+      "pending": [
+        {
+          "short": "เวลารอบ 2: 11:30 หรือ 12:00",
+          "full": "เวลารอบสอง: ตารางรวมเขียน 11:30 น. แต่ประกาศ School Tour เขียน 12:00 น."
+        }
+      ],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule",
+        "src-school-tour"
+      ],
+      "status": "confirmed",
+      "search": [
+        "สคูลทัวร์",
+        "ทัวร์โรงเรียน",
+        "school tour",
+        "ศรีอยุธยา",
+        "สาธิต มศว",
+        "ประสานมิตร",
+        "kimi to doko ka e ikitai",
+        "อยากจะไปกับเธอ"
+      ],
+      "shortTh": "School Tour"
+    },
+    {
+      "id": "conan-gala-2026-11-27",
+      "nameTh": "Gala Premiere Detective Conan",
+      "name": "Detective Conan: The Crimson Closing Day Gala Premiere",
+      "group": "BNK48",
+      "type": "other",
+      "start": "2026-11-27",
+      "end": "2026-11-27",
+      "venue": "SF World Cinema, centralwOrld",
+      "venueTh": "เอสเอฟ เวิลด์ ซีนีม่า เซ็นทรัลเวิลด์",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "members": [
+        "hoop",
+        "khowjow",
+        "l",
+        "neen"
+      ],
+      "groupNoteTh": "ตารางไม่ได้ระบุวง จัดเป็น BNK48 จากรายชื่อสมาชิก",
+      "pending": [
+        {
+          "short": "วง: อนุมานจากรายชื่อสมาชิก",
+          "full": "วงต้นสังกัด: ตารางไม่ได้ระบุ จัดตามรายชื่อสมาชิก"
+        }
+      ],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule"
+      ],
+      "status": "confirmed",
+      "search": [
+        "โคนัน",
+        "ยอดนักสืบจิ๋วโคนัน",
+        "พรีเมียร์",
+        "หนัง",
+        "เซ็นทรัลเวิลด์",
+        "sf world",
+        "centralworld"
+      ],
+      "shortTh": "พรีเมียร์ โคนัน"
+    },
+    {
+      "id": "roadshow-bigc-rajdamri-2026-11-28",
+      "nameTh": "Roadshow อยากจะไปกับเธอ · บิ๊กซี ราชดำริ",
+      "name": "BNK48 & CGM48 Special Single “Kimi to Doko ka e Ikitai” Roadshow",
+      "group": "both",
+      "type": "roadshow",
+      "start": "2026-11-28",
+      "end": "2026-11-29",
+      "startTime": "12:00",
+      "endTime": "18:00",
+      "timeNoteTh": "12:00–18:00 น. ทั้งสองวัน ตามประกาศ Roadshow บิ๊กซี ราชดำริ (Mini Concert 12:00, Group Hi-Touch 14:00 และ 17:00)",
+      "venue": "Big C Rajdamri",
+      "venueTh": "บิ๊กซี ราชดำริ",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "days": [
+        {
+          "date": "2026-11-28",
+          "members": [
+            "arlee",
+            "emmy",
+            "janry",
+            "luksorn",
+            "patt",
+            "sindy"
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "members": [
+            "blythe",
+            "grape",
+            "mail",
+            "mirin",
+            "monet",
+            "praew"
+          ]
+        }
+      ],
+      "pending": [
+        {
+          "short": "28 พ.ย.: Patt หรือ Marine",
+          "full": "วันที่ 28 พ.ย.: ตารางรวมเขียน Patt แต่ประกาศ Roadshow บิ๊กซี ราชดำริ เขียน Marine"
+        }
+      ],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule",
+        "src-bigc",
+        "src-fan-monet"
+      ],
+      "status": "confirmed",
+      "search": [
+        "โรดโชว์",
+        "roadshow",
+        "บิ๊กซี",
+        "big c",
+        "ราชดำริ",
+        "marine",
+        "มารีน",
+        "kimi to doko ka e ikitai",
+        "อยากจะไปกับเธอ"
+      ],
+      "shortTh": "โรดโชว์ บิ๊กซี"
+    },
+    {
+      "id": "roadshow-union-mall-2026-12-05",
+      "nameTh": "Roadshow อยากจะไปกับเธอ · ยูเนี่ยนมอลล์",
+      "name": "BNK48 & CGM48 Special Single “Kimi to Doko ka e Ikitai” Roadshow",
+      "group": "both",
+      "type": "roadshow",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "venue": "Union Mall",
+      "venueTh": "ยูเนี่ยนมอลล์",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "members": [
+            "hoop",
+            "khaimook",
+            "khowjow",
+            "mint",
+            "wawa",
+            "yoghurt"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "members": [
+            "fame",
+            "hoop",
+            "khaimook",
+            "khowjow",
+            "mint",
+            "wawa"
+          ]
+        }
+      ],
+      "pending": [],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule"
+      ],
+      "status": "confirmed",
+      "search": [
+        "โรดโชว์",
+        "roadshow",
+        "ยูเนี่ยนมอลล์",
+        "union mall",
+        "ลาดพร้าว",
+        "kimi to doko ka e ikitai",
+        "อยากจะไปกับเธอ"
+      ],
+      "shortTh": "โรดโชว์ ยูเนี่ยนฯ"
+    },
+    {
+      "id": "cdw-exhibition-2026-12-05",
+      "nameTh": "Chiang Mai Design Week · นิทรรศการ CGM48 Original Stage",
+      "name": "Chiang Mai Design Week: CGM48 The Original Stage Exhibition",
+      "group": "CGM48",
+      "type": "exhibition",
+      "start": "2026-12-05",
+      "end": "2026-12-13",
+      "timeNoteTh": "ตารางไม่ระบุเวลาเปิดปิดของนิทรรศการ · Members Visit Round 7–11 ธ.ค. 10:00–20:00 น. (โพสต์ทางการ @cgm48official)",
+      "venue": "Chiangmai Cultural Centre",
+      "venueTh": "หอกลางเวียง",
+      "province": "Chiang Mai",
+      "provinceTh": "เชียงใหม่",
+      "membersLabel": "CGM48 Members",
+      "membersLabelTh": "สมาชิก CGM48",
+      "notesTh": [
+        "ประกาศทางการของ @cgm48official ระบุ Members Visit Round 7–11 ธ.ค. เวลา 10:00–20:00 น. ที่หอกลางเวียง",
+        "@valentinecgmfc (แฟนคลับ) ระบุวันที่ 7 ธ.ค. ที่หอกลางเวียง ตรงกับช่วง Members Visit — ไม่ใช่โพสต์ทางการ"
+      ],
+      "pending": [],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule",
+        "src-cgm-os-schedule",
+        "src-cgm-os-visit",
+        "src-fan-valentine"
+      ],
+      "status": "confirmed",
+      "search": [
+        "นิทรรศการ",
+        "exhibition",
+        "เชียงใหม่ ดีไซน์ วีค",
+        "design week",
+        "สถานีเชียงใหม่",
+        "original stage",
+        "หอกลางเวียง",
+        "cgm48 original stage"
+      ],
+      "shortTh": "นิทรรศการ CGM48"
+    },
+    {
+      "id": "mv-premiere-2026-12-05",
+      "nameTh": "MV Premiere “สถานีเชียงใหม่ – Chiang Mai Station”",
+      "name": "CGM48 Original Stage Main Song “สถานีเชียงใหม่ – Chiang Mai Station” MV Premiere",
+      "group": "CGM48",
+      "type": "release",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "venue": "Central Chiangmai Airport (Lanna Smile Station)",
+      "venueTh": "เซ็นทรัล เชียงใหม่ แอร์พอร์ต (Lanna Smile Station)",
+      "province": "Chiang Mai",
+      "provinceTh": "เชียงใหม่",
+      "pending": [],
+      "sources": [
+        "src-cgm-mv",
+        "src-cgm-os-schedule"
+      ],
+      "status": "confirmed",
+      "search": [
+        "เอ็มวี",
+        "mv",
+        "ปล่อยเอ็มวี",
+        "สถานีเชียงใหม่",
+        "chiang mai station",
+        "เพลงหลัก",
+        "original stage"
+      ],
+      "shortTh": "MV สถานีเชียงใหม่"
+    },
+    {
+      "id": "lanna-smile-station-2026-12-05",
+      "nameTh": "สถานีเชียงใหม่ · Lanna Smile Station",
+      "name": "“สถานีเชียงใหม่” CGM48 Lanna Smile Station",
+      "group": "CGM48",
+      "type": "other",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "venue": "Central Chiangmai Airport",
+      "venueTh": "เซ็นทรัล เชียงใหม่ แอร์พอร์ต",
+      "province": "Chiang Mai",
+      "provinceTh": "เชียงใหม่",
+      "membersLabel": "All CGM48 Members",
+      "membersLabelTh": "สมาชิก CGM48 ทุกคน",
+      "notesTh": [
+        "มีสินค้าที่ระลึกและตู้ Photobooth ในงาน ตามโพสต์ทางการ @cgm48official"
+      ],
+      "pending": [],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule",
+        "src-cgm-os-schedule",
+        "src-cgm-os-merch"
+      ],
+      "status": "confirmed",
+      "search": [
+        "ลานนา สไมล์ สเตชั่น",
+        "lanna",
+        "แอร์พอร์ต",
+        "สนามบิน",
+        "สถานีเชียงใหม่",
+        "central chiangmai airport"
+      ],
+      "shortTh": "Lanna Smile"
+    },
+    {
+      "id": "roadshow-mbk-2026-12-12",
+      "nameTh": "Roadshow อยากจะไปกับเธอ · เอ็มบีเค เซ็นเตอร์",
+      "name": "BNK48 & CGM48 Special Single “Kimi to Doko ka e Ikitai” Roadshow",
+      "group": "both",
+      "type": "roadshow",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "venue": "MBK Center",
+      "venueTh": "เอ็มบีเค เซ็นเตอร์",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "membersTbc": true,
+      "pending": [],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule"
+      ],
+      "status": "confirmed",
+      "search": [
+        "โรดโชว์",
+        "roadshow",
+        "เอ็มบีเค",
+        "mbk",
+        "มาบุญครอง",
+        "kimi to doko ka e ikitai",
+        "อยากจะไปกับเธอ"
+      ],
+      "shortTh": "โรดโชว์ MBK"
+    },
+    {
+      "id": "cgm-fansign-2026-12-12",
+      "nameTh": "สถานีเชียงใหม่ · Exhibition Book Fansign Event",
+      "name": "“สถานีเชียงใหม่” CGM48 Original Stage Exhibition Book Fansign Event",
+      "group": "CGM48",
+      "type": "fanmeet",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "venue": "Muan More Space, Central Chiangmai Airport",
+      "venueTh": "Muan More Space (ตารางรวมเขียนต่อท้ายว่า Central Chiangmai Airport)",
+      "province": "Chiang Mai",
+      "provinceTh": "เชียงใหม่",
+      "membersLabel": "All CGM48 Members",
+      "membersLabelTh": "สมาชิก CGM48 ทุกคน",
+      "pending": [
+        {
+          "short": "สถานที่: ตารางรวมกับโพสต์งานเขียนไม่ตรงกัน",
+          "full": "สถานที่: ตารางรวมเขียน “Muan More Space, Central Chiangmai Airport” แต่โพสต์เฉพาะงานของ @cgm48official เขียนแค่ Muan More Space เชียงใหม่"
+        }
+      ],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule",
+        "src-cgm-os-fansign"
+      ],
+      "status": "confirmed",
+      "search": [
+        "แฟนไซน์",
+        "fansign",
+        "ลายเซ็น",
+        "exhibition book",
+        "หนังสือ",
+        "ม่วนมอร์",
+        "muan more",
+        "สถานีเชียงใหม่"
+      ],
+      "shortTh": "แฟนไซน์ CGM48"
+    },
+    {
+      "id": "roadshow-paradise-park-2026-12-19",
+      "nameTh": "Roadshow อยากจะไปกับเธอ · พาราไดซ์ พาร์ค",
+      "name": "BNK48 & CGM48 Special Single “Kimi to Doko ka e Ikitai” Roadshow",
+      "group": "both",
+      "type": "roadshow",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "venue": "Paradise Park",
+      "venueTh": "พาราไดซ์ พาร์ค",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "membersTbc": true,
+      "pending": [],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule"
+      ],
+      "status": "confirmed",
+      "search": [
+        "โรดโชว์",
+        "roadshow",
+        "พาราไดซ์",
+        "paradise park",
+        "ศรีนครินทร์",
+        "kimi to doko ka e ikitai",
+        "อยากจะไปกับเธอ"
+      ],
+      "shortTh": "โรดโชว์ พาราไดซ์"
+    },
+    {
+      "id": "birthday-praew-wawa-2026-12-20",
+      "nameTh": "แฟนมีตวันเกิด Praew & Wawa",
+      "name": "Praew BNK48 & Wawa BNK48’s Birthday Fanmeet",
+      "group": "BNK48",
+      "type": "birthday",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "the Bazaar hotel Bangkok",
+      "venueTh": "the Bazaar hotel Bangkok",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "membersTbc": true,
+      "hostMembers": [
+        "praew",
+        "wawa"
+      ],
+      "pending": [],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule"
+      ],
+      "status": "confirmed",
+      "search": [
+        "วันเกิด",
+        "birthday",
+        "แฟนมีต",
+        "fanmeet",
+        "บาซาร์",
+        "bazaar",
+        "แพรว",
+        "วาวา"
+      ],
+      "shortTh": "วันเกิด แพรว·วาวา"
+    },
+    {
+      "id": "birthday-luksorn-mail-2026-12-20",
+      "nameTh": "แฟนมีตวันเกิด Luksorn & Mail",
+      "name": "Luksorn BNK48 & Mail BNK48’s Birthday Fanmeet",
+      "group": "BNK48",
+      "type": "birthday",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "venue": "the Bazaar hotel Bangkok",
+      "venueTh": "the Bazaar hotel Bangkok",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "membersTbc": true,
+      "hostMembers": [
+        "luksorn",
+        "mail"
+      ],
+      "pending": [],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule"
+      ],
+      "status": "confirmed",
+      "search": [
+        "วันเกิด",
+        "birthday",
+        "แฟนมีต",
+        "fanmeet",
+        "บาซาร์",
+        "bazaar",
+        "ลูกศร",
+        "เมล"
+      ],
+      "shortTh": "วันเกิด ลูกศร·เมล"
+    },
+    {
+      "id": "santy-factory-2026-12-25",
+      "nameTh": "Santy Factory",
+      "name": "BNK48 & CGM48 Santy Factory",
+      "group": "both",
+      "type": "other",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "venue": "MCC Hall, The Mall Lifestore Bangkapi",
+      "venueTh": "เอ็มซีซี ฮอลล์ เดอะมอลล์ ไลฟ์สโตร์ บางกะปิ",
+      "province": "Bangkok",
+      "provinceTh": "กรุงเทพฯ",
+      "membersLabel": "All BNK48 & CGM48 Members",
+      "membersLabelTh": "สมาชิก BNK48 และ CGM48 ทุกคน",
+      "pending": [
+        {
+          "short": "ประเภทงาน: ตารางไม่ระบุ",
+          "full": "ประเภทงาน: ตารางไม่ได้บอกว่าเป็นงานแบบไหน จัดเป็น “อื่น ๆ”"
+        }
+      ],
+      "sources": [
+        "src-bnk-schedule",
+        "src-cgm-schedule",
+        "src-fan-pawtel"
+      ],
+      "status": "confirmed",
+      "search": [
+        "ซานตี้",
+        "ซานต้า",
+        "แฟคทอรี่",
+        "christmas",
+        "คริสต์มาส",
+        "บางกะปิ",
+        "mcc hall",
+        "เดอะมอลล์",
+        "the mall"
+      ],
+      "shortTh": "Santy Factory"
+    }
+  ]
+}

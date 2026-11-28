@@ -40,6 +40,11 @@ const demoOnlyTools = isProdHost ? [] : [
     desc: "ค้นหาว่าสมาชิก BNK48 และ CGM48 คนไหนขึ้นเพลงอะไรบ้างในคอนเสิร์ต 14 พ.ย. 2026 จากตารางของ @immabird_z",
     href: "/jod-setlist/",
   },
+  {
+    name: "ปฏิทินงาน 48",
+    desc: "ตารางงาน BNK48 และ CGM48 เดือน พ.ย.–ธ.ค. 2026 ค้นหา กรอง และเพิ่มลงปฏิทินได้ ถอดจากตารางทางการ",
+    href: "/event-calendar/",
+  },
 ];
 
 $("#cards").innerHTML = TOOLS.map((t) => `

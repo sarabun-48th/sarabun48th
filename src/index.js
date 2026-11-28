@@ -2,7 +2,8 @@
 // at /ge6-results/, GE6 press tour at /ge-press-tour/, 48th-songs
 // at /48th-songs/, 48-events at /48-events/
 // and ge-song-wish at /ge-song-wish/,
-// and jod-setlist at /jod-setlist/
+// jod-setlist at /jod-setlist/
+// and event-calendar at /event-calendar/
 // (demo host only), with two small form APIs backed
 // by D1 (sarabun48th-feedback).
 import { TOOLS } from "../public/tools.js";
@@ -37,6 +38,10 @@ import jodHtml from "../public/jod-setlist/index.html";
 import jodCss from "../public/jod-setlist/style.css";
 import jodJs from "../public/jod-setlist/app.js";
 import jodData from "../public/jod-setlist/data.json";
+import calHtml from "../public/event-calendar/index.html";
+import calCss from "../public/event-calendar/style.css";
+import calJs from "../public/event-calendar/app.js";
+import calData from "../public/event-calendar/data.json";
 import ogLandingB64 from "./og-landing.js";
 import ogGeB64 from "./og-ge2026.js";
 import ogGe6B64 from "./og-ge6-results.js";
@@ -45,6 +50,7 @@ import ogSongsB64 from "./og-48th-songs.js";
 import ogEvB64 from "./og-48-events.js";
 import ogWishB64 from "./og-ge-song-wish.js";
 import ogJodB64 from "./og-jod-setlist.js";
+import ogCalB64 from "./og-event-calendar.js";
 import { faviconIco, favicon32, appleTouch, icon512, logoWebp } from "./brand.js";
 
 const b64ToBytes = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
@@ -56,6 +62,7 @@ const ogSongs = b64ToBytes(ogSongsB64);
 const ogEv = b64ToBytes(ogEvB64);
 const ogWish = b64ToBytes(ogWishB64);
 const ogJod = b64ToBytes(ogJodB64);
+const ogCal = b64ToBytes(ogCalB64);
 const ico = b64ToBytes(faviconIco);
 const fav32 = b64ToBytes(favicon32);
 const apple = b64ToBytes(appleTouch);
@@ -112,6 +119,12 @@ const FILES = {
   "/jod-setlist/app.js": [jodJs, "text/javascript; charset=utf-8"],
   "/jod-setlist/data.json": [jodData, "application/json; charset=utf-8"],
   "/jod-setlist/og.png": [ogJod, "image/png"],
+  "/event-calendar/": [calHtml, "text/html; charset=utf-8"],
+  "/event-calendar/index.html": [calHtml, "text/html; charset=utf-8"],
+  "/event-calendar/style.css": [calCss, "text/css; charset=utf-8"],
+  "/event-calendar/app.js": [calJs, "text/javascript; charset=utf-8"],
+  "/event-calendar/data.json": [calData, "application/json; charset=utf-8"],
+  "/event-calendar/og.png": [ogCal, "image/png"],
   "/og.png": [ogLanding, "image/png"],
   "/ge2026/og.png": [ogGe, "image/png"],
   "/favicon.ico": [ico, "image/x-icon"],
@@ -215,13 +228,18 @@ export default {
       url.pathname = "/jod-setlist/";
       return Response.redirect(url.toString(), 301);
     }
+    if (pathname === "/event-calendar") {
+      url.pathname = "/event-calendar/";
+      return Response.redirect(url.toString(), 301);
+    }
     // Demo-only pages: one Worker serves both hosts, so hide these paths on prod.
     const demoOnly = pathname === "/ge6-results/" || pathname.startsWith("/ge6-results/")
       || pathname === "/ge-press-tour/" || pathname.startsWith("/ge-press-tour/")
       || pathname === "/48th-songs/" || pathname.startsWith("/48th-songs/")
       || pathname === "/48-events/" || pathname.startsWith("/48-events/")
       || pathname === "/ge-song-wish/" || pathname.startsWith("/ge-song-wish/")
-      || pathname === "/jod-setlist/" || pathname.startsWith("/jod-setlist/");
+      || pathname === "/jod-setlist/" || pathname.startsWith("/jod-setlist/")
+      || pathname === "/event-calendar/" || pathname.startsWith("/event-calendar/");
     if (demoOnly && isProdHost) return new Response("Not found", { status: 404 });
     if (pathname === "/api/feedback" || pathname === "/api/suggest") {
       if (request.method !== "POST") return json({ ok: false, error: "method_not_allowed" }, 405);
